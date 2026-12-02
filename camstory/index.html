@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the stories behind vintage and modern cameras with CamStory.">
+    <title>CamStory — Every camera has a story</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="./">CamStory</a>
+      <span class="header-note">Camera identification, with context</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="overline">AI-powered camera identification &amp; storytelling</p>
+          <h1 id="hero-title">Cameras have stories. Discover them.</h1>
+          <p class="hero-supporting">Point your camera at any vintage or modern camera. CamStory identifies the make and model, then writes the story of its era — its design, its cultural moment, the photographers who made it famous.</p>
+        </div>
+        <div id="hero-stats" class="hero-stats" aria-label="CamStory at a glance"></div>
+      </section>
+
+      <section id="accuracy" class="section accuracy-section" aria-labelledby="accuracy-title">
+        <div>
+          <p class="overline">Know what you’re holding</p>
+          <h2 id="accuracy-title">Accuracy is only the beginning.</h2>
+        </div>
+        <div id="accuracy-details" class="accuracy-details"></div>
+        <div id="accuracy-quote" class="accuracy-quote"></div>
+      </section>
+
+      <section id="reviews" class="section reviews-section" aria-labelledby="reviews-title">
+        <div class="section-heading">
+          <p class="overline">From the community</p>
+          <h2 id="reviews-title">Loved by camera enthusiasts</h2>
+          <p id="review-summary" class="review-summary"></p>
+        </div>
+        <div id="review-grid" class="review-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">CamStory · Look closer. Learn the story.</footer>
+    <script type="module" src="./render.js"></script>
+  </body>
+</html>
